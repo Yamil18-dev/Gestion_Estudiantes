@@ -1,0 +1,33 @@
+﻿@page "{id:int}"
+@model GestionEstudiantes.Pages.Estudiantes.EditarModel
+
+<h2>Editar estudiante</h2>
+
+<form method="post">
+
+    <input type="hidden" asp-for="Estudiante.Id" />
+
+    <div class="mb-3">
+        <label>Nombre</label>
+        <input asp-for="Estudiante.Nombre" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Edad</label>
+        <input asp-for="Estudiante.Edad" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Promedio</label>
+        <input asp-for="Estudiante.Promedio" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Guardar cambios
+    </button>
+
+    <a asp-page="./Index" class="btn btn-secondary">
+        Cancelar
+    </a>
+
+</form>
